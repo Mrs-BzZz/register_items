@@ -1,4 +1,4 @@
-return {
+    {
     ['bzzz_weapon_advancedrifle'] = {
         label = 'Advanced Rifle',
         weight = 10,
@@ -2134,4 +2134,3 @@ return {
         close = true,
         description = 'Weapon crafting part',
     },
-}
